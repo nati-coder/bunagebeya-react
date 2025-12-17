@@ -1,0 +1,10 @@
+.filters {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.filters select {
+  padding: 5px 10px;
+  border-radius: 6px;
+}

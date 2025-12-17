@@ -1,0 +1,24 @@
+body {
+  margin: 0;
+  font-family: Poppins, sans-serif;
+}
+
+.coffee-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.coffee-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.coffee-image {
+  height: 180px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 8px;
+}
